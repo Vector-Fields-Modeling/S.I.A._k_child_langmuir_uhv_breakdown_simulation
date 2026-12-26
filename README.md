@@ -10,7 +10,7 @@ The script generates a side-by-side comparative layout illustrating the synchron
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Evaluates non-linear geometric and circuit-dependent terms combining initial machine voltage $\(V_0 = 50\text{ kV}\)$, a millimetric gap distance $\(d = 1.6315\text{ mm}\)$, an adiabatic expansion velocity $\(c_{\text{exp}} \approx 4,252\text{ m/s}\)$, and a Leyden jar filter storage $\(C_{\text{filtro}} = 100\text{ pF}\)$.
+* **Mathematical Foundations:** Evaluates non-linear geometric and circuit-dependent terms combining initial machine voltage $\(V_0 = 50\text{ kV}\)$, a millimetric gap distance $\(d = 1.6315\text{ mm}\)$, an adiabatic expansion velocity $\(c_{\text{exp}} \approx 4,252\text{ m/s}\)$, and a Leyden jar filter storage $\(C_{\text{filter}} = 100\text{ pF}\)$.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Processes an exact analytical matrix array spanning an equidistant 1000-point time grid to avoid singular floating-point values near the expansion threshold boundary.
 
